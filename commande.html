@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commande en ligne - Jus Naturelle de chez Namaste Service</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/extra.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Jus Naturelle de chez Namaste Service</div>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="produits.html">Nos produits</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="commande.html">Commande en ligne</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="temoignages.html">Témoignages</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <section class="commande reveal">
+            <h1>Commande en ligne</h1>
+            <p>Commandez vos jus préférés en quelques clics ! Remplissez le formulaire ci-dessous, nous vous contacterons pour la confirmation et la livraison.</p>
+            <form action="#" method="post" class="form-commande">
+                <label for="nom">Nom complet :</label>
+                <input type="text" id="nom" name="nom" required>
+                <label for="tel">Téléphone :</label>
+                <input type="tel" id="tel" name="tel" required>
+                <label for="adresse">Adresse de livraison :</label>
+                <input type="text" id="adresse" name="adresse" required>
+                <label for="produit">Produit :</label>
+                <select id="produit" name="produit" required>
+                    <option value="">Sélectionnez un jus</option>
+                    <option>Jus de Gingembre</option>
+                    <option>Jus d'Ananas</option>
+                    <option>Jus de Bissap</option>
+                    <option>Jus de Baobab</option>
+                    <option>Jus de Mangue</option>
+                    <option>Jus de Pastèque</option>
+                    <option>Jus Citron Menthe</option>
+                    <option>Gingembre Intense</option>
+                </select>
+                <label for="quantite">Quantité :</label>
+                <input type="number" id="quantite" name="quantite" min="1" max="100" required>
+                <label for="commentaire">Commentaire :</label>
+                <textarea id="commentaire" name="commentaire" placeholder="Précisez un créneau de livraison, un goût particulier, etc."></textarea>
+                <button type="submit">Commander</button>
+            </form>
+            <div class="infos-commande">
+                <h2>Comment ça marche ?</h2>
+                <ol>
+                    <li>Remplissez le formulaire ci-dessus.</li>
+                    <li>Nous vous contactons pour confirmer la commande.</li>
+                    <li>Livraison rapide à domicile ou point relais.</li>
+                    <li>Paiement à la livraison ou par mobile money.</li>
+                </ol>
+                <h2>Avantages de la commande en ligne</h2>
+                <ul>
+                    <li>Simple, rapide et sécurisé</li>
+                    <li>Promotions exclusives web</li>
+                    <li>Livraison offerte dès 10 bouteilles</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer>
+    <p>&copy; 2025 Jus Naturelle de chez Namaste Service. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

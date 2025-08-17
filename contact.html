@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact - Jus Naturelle de chez Namaste Service</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/extra.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <!-- ...existing code... -->
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="produits.html">Nos produits</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="commande.html">Commande en ligne</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="temoignages.html">Témoignages</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <section class="contact reveal">
+            <h1>Contactez-nous</h1>
+            <form action="https://formspree.io/f/mwkgyyqg" method="POST">
+                <input type="hidden" name="_next" value="contact.html?sent=1">
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" required>
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" required>
+                <label for="tel">Téléphone :</label>
+                <input type="tel" id="tel" name="tel">
+                <label for="sujet">Sujet :</label>
+                <input type="text" id="sujet" name="sujet">
+                <label for="message">Message :</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">Envoyer</button>
+            </form>
+            <div class="infos-contact">
+                <p><b>Email :</b> aganzeconstantin@gmail.com</p>
+                <p><b>Téléphone :</b> 0993248552</p>
+                <p><b>Horaires :</b> Lundi - Samedi : 8h - 19h</p>
+                <p><b>Adresse :</b> Nord Kivu, Goma</p>
+            </div>
+            <div class="carte">
+                <h2>Nous trouver</h2>
+                <img src="assets/img/image.jpg" alt="Carte emplacement" class="img-carte">
+            </div>
+            <div class="reseaux">
+                <h2>Suivez-nous</h2>
+                <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">WhatsApp</a>
+            </div>
+            <!-- Message de confirmation -->
+            <div id="confirmation-message" class="confirmation-message">
+                Merci, votre message a bien été envoyé !
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Jus Naturelle de chez Namaste Service. Tous droits réservés.</p>
+    </footer>
+</body>
+<script>
+// Afficher le message de confirmation si ?sent=1 dans l'URL
+if (window.location.search.includes('sent=1')) {
+    var msg = document.getElementById('confirmation-message');
+    if (msg) msg.style.display = 'block';
+}
+</script>
+</html>
